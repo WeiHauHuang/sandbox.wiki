@@ -9,4 +9,6 @@
 
 ***
 `print("Hellow Wiki!")`
-![](https%3A%2F%2Fwww.facebook.com%2Fphoto.php%3Ffbid%3D1377875662239383%26set%3Da.214526668574294.65591.100000508886247%26type%3D3)
+<div align="left">
+<img src="https://user-images.githubusercontent.com/42149833/43820826-e7e0076e-9b19-11e8-92da-a4e92d875bb3.jpg" height="300px" alt="图片说明" ><img src="https://user-images.githubusercontent.com/42149833/43821022-891e73ae-9b1a-11e8-99c9-54034615771e.jpg" height="300px" alt="图片说明" >    
+</div>
