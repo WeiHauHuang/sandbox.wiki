@@ -9,4 +9,4 @@
 
 ***
 `print("Hellow Wiki!")`
-file:///C:/Users/green/Desktop/1.jpg
+![](file:///C:/Users/green/Desktop/1.jpg)
