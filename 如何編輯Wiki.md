@@ -1,10 +1,12 @@
 # To the github
 
 ***
+* 
+* 
 
 1. enter Wiki
 2. text sth.
 
 ***
 `print("Hellow Wiki!")`
-![](C:\Users\green\Desktop)
+![](C:\Users\green\Desktop\1.jpg)
